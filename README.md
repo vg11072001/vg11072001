@@ -5,10 +5,10 @@
 
 ## Hi there
 I'm Vanshika, nice to have you here! 
-Leveraging coding and problem-solving in Machine Learning, Deep Learning, and Transformer pipelines.
+I apply software engineering techniques and problem-solving skills to build Machine Learning, Deep Learning, and Transformer pipelines.
 
 
-Open to exchange findings on *"Why is this model taking too long to train?"*.
+Always down to trade notes on the eternal question *"Why is this model taking too long to train?"*.
 
 ---
 
