@@ -13,10 +13,11 @@ Always down to trade notes on the eternal question *"Why is this model taking to
 ---
 
 #### Let's Connect on
-[Linkedin](https://www.linkedin.com/in/vanshikagupta-/)  |  [Kaggle](https://www.kaggle.com/vanshikagupta1136)  |  [Email](mailto:vanshika.arvind.gupta@gmail.com)
+[Linkedin](https://www.linkedin.com/in/vanshikagupta-/)  |  [Email](mailto:vanshika.arvind.gupta@gmail.com)
 
 
 <!--
+ [Kaggle](https://www.kaggle.com/vanshikagupta1136) 
 **vg11072001/vg11072001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
