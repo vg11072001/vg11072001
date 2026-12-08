@@ -5,9 +5,7 @@
 
 ## Hi there
 I'm Vanshika, nice to have you here! 
-
-* I'm a **Data Scientist**. 
-* Leveraging coding and problem-solving in Machine Learning, Deep Learning, and Transformer pipelines.
+Leveraging coding and problem-solving in Machine Learning, Deep Learning, and Transformer pipelines.
 
 
 Open to exchange findings on *"Why is this model taking too long to train?"*.
